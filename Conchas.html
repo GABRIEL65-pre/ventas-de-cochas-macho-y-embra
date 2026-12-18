@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" "width=device-width, initial-scale=1.0">
+  <title>Proyecto: Página Web para la Venta de Conchas Macho y Hembra</title>
+  <style>
+    :root {
+      --navy: #123247;
+      --teal: #087f83;
+      --cyan: #dff4f3;
+      --sand: #f4f0e8;
+      --ink: #263238;
+      --line: #b9c7cc;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #e8edf0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.55;
+    }
+    main {
+      max-width: 980px;
+      margin: 24px auto;
+      background: var(--white);
+      box-shadow: 0 6px 28px rgba(18,50,71,.14);
+    }
+    section { padding: 34px 52px; border-bottom: 1px solid #e5eaec; }
+    .cover {
+      min-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      background:
+        linear-gradient(135deg, rgba(18,50,71,.96), rgba(8,127,131,.84)),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M0 40 Q20 20 40 40 T80 40 M0 55 Q20 35 40 55 T80 55' fill='none' stroke='%23fff' stroke-opacity='.12'/%3E%3C/svg%3E");
+      color: white;
+      border: 0;
+    }
+    .cover small, .cover .tagline { letter-spacing: 2px; text-transform: uppercase; }
+    .cover h1 { max-width: 760px; margin: 25px auto 18px; font-size: clamp(34px, 6vw, 58px); line-height: 1.08; }
+    .cover h2 { font-size: clamp(18px, 3vw, 26px); font-weight: 400; max-width: 760px; margin: auto; }
+    .cover table { width: 100%; max-width: 760px; margin: 20px auto 0; border-collapse: collapse; background: rgba(255,255,255,.09); }
+    .cover th, .cover td { border: 1px solid rgba(255,255,255,.38); padding: 12px 14px; text-align: left; }
+    .cover th { width: 28%; }
+    h2.section-title {
+      color: var(--navy);
+      border-bottom: 3px solid var(--teal);
+      padding-bottom: 8px;
+      margin: 0 0 22px;
+      text-transform: uppercase;
+    }
+    h3 { color: var(--teal); margin: 24px 0 10px; }
+    h4 { color: var(--navy); margin: 18px 0 8px; }
+    p { margin: 0 0 12px; }
+    ul, ol { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .index { columns: 2; column-gap: 38px; }
+    .index a { color: var(--navy); text-decoration: none; display: block; border-bottom: 1px dotted #ccd6da; padding: 7px 0; }
+    .index a span { color: #687b82; float: right; }
+    .callout {
+      background: var(--cyan);
+      border-left: 5px solid var(--teal);
+      padding: 18px 22px;
+      margin: 18px 0;
+    }
+    .quote {
+      background: var(--sand);
+      border-left: 5px solid var(--navy);
+      padding: 18px 22px;
+      margin: 18px 0;
+      text-align: center;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .card { border: 1px solid var(--line); border-radius: 6px; padding: 18px; background: #fbfcfc; }
+    .card h3 { margin-top: 0; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0 22px; }
+    th { background: var(--navy); color: white; }
+    th, td { border: 1px solid var(--line); padding: 10px 12px; vertical-align: top; }
+    tbody tr:nth-child(even) { background: #f5f8f8; }
+    .total-row td { background: var(--cyan); font-weight: 700; }
+    .metric { font-size: 30px; color: var(--teal); font-weight: 800; }
+    .footer { color: #718188; font-size: 13px; text-align: center; margin-top: 28px; }
+    @media (max-width: 720px) {
+      main { margin: 0; }
+      section { padding: 28px 20px; }
+      .grid { grid-template-columns: 1fr; }
+      .index { columns: 1; }
+      table { display: block; overflow-x: auto; white-space: nowrap; }
+      .cover th { width: auto; }
+    }
+    @media print {
+      body { background: white; }
+      main { max-width: none; margin: 0; box-shadow: none; }
+      section { min-height: 0; break-before: page; padding: 38px 46px; }
+      .cover { min-height: 250mm; break-before: avoid; }
+      .card, table, .callout { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <section class="cover">
+    <div>
+      <small>Unidad Educativa / Instituto Superior Tecnológico</small>
+      <h1>PROYECTO DE EMPRENDIMIENTO Y COMERCIO ELECTRÓNICO</h1>
+      <h2>Creación de una página web para la venta de conchas macho y hembra</h2>
+      <p class="tagline">Comercialización directa de concha prieta con trazabilidad, talla legal y cadena de frío</p>
+    </div>
+    <table>
+      <tr><th>Autor(es)</th><td>GÉNESIS BELÉN,Gabriel Preciado
+      </td></tr>
+      <tr><th>Tutor / Docente guía</th><td><div Mayoire=""></div></td></tr>
+      <tr><th>Especialidad / Carrera</th><td>[Informática / Comercio Electrónico / Administración / Acuicultura]</td></tr>
+      <tr><th>Ubicación del proyecto</th><td>Eloy Alfaro, Provincia de Esmeraldas - Ecuador</td></tr>
+      <tr><th>Año lectivo / período</th><td>2026</td></tr>
+    </table>
+  </section>
+
+  <section id="indice">
+    <h2 class="section-title">Índice</h2>
+    <div class="index">
+      <a href="#resumen">Resumen ejecutivo <span>3</span></a>
+      <a href="#antecedentes">Antecedentes <span>3</span></a>
+      <a href="#desarrollo">1. Desarrollo <span>4</span></a>
+      <a href="#situacional">1.1. Análisis situacional <span>4</span></a>
+      <a href="#mision">1.2. Misión <span>5</span></a>
+      <a href="#vision">1.3. Visión <span>5</span></a>
+      <a href="#objetivos">2. Objetivos <span>5</span></a>
+      <a href="#justificacion">3. Justificación <span>6</span></a>
+      <a href="#mercado">4. Estudio de mercado <span>6</span></a>
+      <a href="#productos">4.1.1. Productos y servicios <span>6</span></a>
+      <a href="#clientes">4.1.2. Clientes <span>7</span></a>
+      <a href="#competencia">4.1.3. Competencia <span>8</span></a>
+      <a href="#requerimientos">4.2. Necesidades y requerimientos <span>8</span></a>
+      <a href="#marketing">5. Plan de marketing <span>9</span></a>
+      <a href="#precio">5.1. Precio <span>9</span></a>
+      <a href="#producto">5.2. Producto <span>10</span></a>
+      <a href="#distribucion">5.3. Distribución <span>10</span></a>
+      <a href="#publicidad">5.4. Publicidad <span>11</span></a>
+      <a href="#ruta">5.5. Plan de acción <span>11</span></a>
+      <a href="#produccion">6. Organización de la producción <span>12</span></a>
+      <a href="#estrategia">6.1. Estrategia <span>12</span></a>
+      <a href="#proveedores">6.2. Proveedores <span>13</span></a>
+      <a href="#economia">7. Información económica <span>13</span></a>
+      <a href="#ventas">7.1. Proyección de ventas <span>13</span></a>
+      <a href="#costos">7.2. Costos y beneficio <span>14</span></a>
+      <a href="#conclusiones">8. Conclusiones <span>15</span></a>
+      <a href="#bibliografia">9. Bibliografía <span>15</span></a>
+      <a href="#anexos">10. Anexos <span>16</span></a>
+      <a href="#glosario">11. Glosario <span>17</span></a>
+    </div>
+  </section>
+
+  <section id="resumen">
+    <h2 class="section-title">Resumen ejecutivo</h2>
+    <p>El presente proyecto propone el diseño, desarrollo y puesta en marcha de una página web de comercio electrónico especializada en la comercialización directa de conchas prietas en sus dos variedades comerciales conocidas localmente como concha hembra (<em>Anadara tuberculosa</em>) y concha macho (<em>Anadara similis</em>). La iniciativa nace en el cantón Eloy Alfaro, provincia de Esmeraldas, una zona reconocida por su riqueza estuarina y su tradición recolectora en los ecosistemas de manglar.</p>
+    <p>A través de la plataforma comercial “ConchaDirecta Manglar”, los clientes podrán seleccionar el tipo de concha, elegir presentaciones por ciento, medio ciento o pulpa desconchada al vacío, verificar certificados de talla mínima legal y programar entregas refrigeradas a nivel local y nacional.</p>
+    <div class="grid">
+      <div class="card"><span class="metric">USD 3.850</span><h3>Inversión inicial</h3></div>
+      <div class="card"><span class="metric">USD 33.480</span><h3>Ventas proyectadas en el año 1</h3></div>
+      <div class="card"><span class="metric">1,35</span><h3>Relación beneficio-costo operativa</h3></div>
+      <div class="card"><span class="metric">2029</span><h3>Año meta de consolidación</h3></div>
+    </div>
+  </section>
+
+  <section id="antecedentes">
+    <h2 class="section-title">Antecedentes</h2>
+    <p>La recolección de concha prieta en los manglares de la costa norte del Ecuador, particularmente en los estuarios de Limones, Valdez, Borbón y La Tola, constituye una actividad ancestral que sustenta a cientos de familias afroecuatorianas y montubias. Históricamente, la cadena de comercialización ha estado dominada por intermediarios que acopian el producto en los muelles a bajos precios y lo revenden en diferentes mercados con márgenes elevados, sin asegurar trazabilidad ni condiciones óptimas de higiene.</p>
+    <p>En la gastronomía ecuatoriana se distingue tradicionalmente la concha hembra, de valva redondeada y gruesa, abundante jugo y sabor intenso, y la concha macho, de valva alargada y delgada, carne firme y rendimiento cárnico elevado. Con la aceleración del comercio digital y la demanda de mariscos frescos con entrega a domicilio, una tienda virtual propia representa una oportunidad para modernizar este comercio tradicional y respetar las vedas y tallas mínimas establecidas por la autoridad pesquera.</p>
+  </section>
+
+  <section id="desarrollo">
+    <h2 class="section-title">1. Desarrollo</h2>
+
+    <h3 id="situacional">1.1. Análisis situacional</h3>
+    <p>El proyecto opera en un entorno productivo donde existe acceso directo al recurso de manglar, conocimiento especializado de las especies y capacidad para ofrecer un producto fresco y trazable. También enfrenta amenazas asociadas a la variabilidad climática, las vedas reproductivas y la competencia informal.</p>
+    <div class="grid">
+      <div class="card"><h3>Fortalezas</h3><ul><li>Acceso directo a zonas artesanales de recolección.</li><li>Conocimiento especializado en la clasificación biológica.</li><li>Producto fresco con talla mínima legal de 45 mm.</li><li>Plataforma rápida con pagos y cotizador mayorista.</li></ul></div>
+      <div class="card"><h3>Debilidades</h3><ul><li>Marca nueva con necesidad de generar confianza.</li><li>Alta perecibilidad si se interrumpe la cadena de frío.</li><li>Capital limitado para campañas masivas.</li></ul></div>
+      <div class="card"><h3>Oportunidades</h3><ul><li>Crecimiento de compras digitales de alimentos frescos.</li><li>Demanda recurrente de restaurantes y hoteles.</li><li>Interés por trazabilidad y comercio justo.</li></ul></div>
+      <div class="card"><h3>Amenazas</h3><ul><li>Vedas reproductivas y restricciones ambientales.</li><li>Cambios climáticos que reducen la captura diaria.</li><li>Competencia informal que vende concha bajo talla legal.</li></ul></div>
+    </div>
+
+    <h3 id="mision">1.2. Misión del proyecto</h3>
+    <div class="callout">Comercializar a través de una plataforma web moderna, segura y transparente conchas prietas macho y hembra frescas, seleccionadas bajo estrictos estándares de higiene, talla legal y cadena de frío, conectando directamente a los recolectores artesanales de los manglares de Eloy Alfaro con hogares y negocios gastronómicos del país.</div>
+
+    <h3 id="vision">1.3. Visión del proyecto</h3>
+    <div class="callout">Consolidarnos al año 2029 como la plataforma digital líder en el Ecuador en la venta directa de concha prieta y mariscos de manglar, reconocidos por nuestra excelencia sanitaria, puntualidad logística, trazabilidad ambiental y contribución al desarrollo económico justo de las comunidades concheras.</div>
+  </section>
+
+  <section id="objetivos">
+    <h2 class="section-title">2. Objetivos</h2>
+    <h3>2.1. Objetivo general</h3>
+    <p>Desarrollar e implementar una página web de comercio electrónico para la comercialización directa de conchas macho (<em>Anadara similis</em>) y conchas hembra (<em>Anadara tuberculosa</em>), optimizando la cadena de suministro desde el manglar hasta el consumidor mediante selección estandarizada, empaque refrigerado y venta digital.</p>
+    <h3>2.2. Objetivos específicos</h3>
+    <ol>
+      <li><strong>Desarrollo tecnológico:</strong> Diseñar una tienda virtual responsiva con catálogo diferenciado por especie, calculadora de cantidades y pasarela de pagos segura.</li>
+      <li><strong>Abastecimiento sostenible:</strong> Establecer alianzas directas con al menos tres asociaciones de recolectores artesanales y garantizar talla mínima legal de 4,5 cm.</li>
+      <li><strong>Calidad e inocuidad:</strong> Implementar protocolos de depuración, lavado, clasificación y embalaje térmico para preservar frescura hasta por 48 horas.</li>
+      <li><strong>Posicionamiento comercial:</strong> Captar 120 clientes particulares recurrentes y 18 restaurantes o cevicherías durante los primeros doce meses.</li>
+      <li><strong>Rentabilidad financiera:</strong> Alcanzar una relación beneficio-costo superior a 1,30 en el primer año fiscal.</li>
+    </ol>
+  </section>
+
+  <section id="justificacion">
+    <h2 class="section-title">3. Justificación</h2>
+    <ul>
+      <li><strong>Justificación económica y comercial:</strong> La venta digital directa elimina eslabones innecesarios de intermediación, permite ofrecer precios competitivos y mejora los márgenes del productor local.</li>
+      <li><strong>Justificación tecnológica:</strong> El comercio electrónico permite diferenciar las especies, automatizar pedidos recurrentes, gestionar pagos electrónicos y emitir facturación inmediata.</li>
+      <li><strong>Justificación ambiental y normativa:</strong> El sistema de trazabilidad por lote certifica la talla mínima y promueve el cumplimiento de los calendarios de veda.</li>
+      <li><strong>Justificación social:</strong> El proyecto fortalece la economía popular de Eloy Alfaro y dignifica el trabajo de mujeres y hombres concheros mediante pagos justos y visibilidad nacional.</li>
+    </ul>
+  </section>
+
+  <section id="mercado">
+    <h2 class="section-title">4. Estudio de mercado</h2>
+    <p>El mercado ecuatoriano de moluscos bivalvos presenta demanda durante todo el año, con picos en fines de semana, feriados y temporada playera. Los canales tradicionales suelen carecer de estandarización en el conteo, mezclar especies y presentar deficiencias en la cadena de frío.</p>
+
+    <h3 id="productos">4.1.1. Productos y servicios</h3>
+    <table>
+      <thead><tr><th>Código</th><th>Producto / servicio</th><th>Descripción</th><th>Presentación</th></tr></thead>
+      <tbody>
+        <tr><td>CH-01</td><td>Concha hembra viva (<em>A. tuberculosa</em>)</td><td>Valva redondeada y gruesa, abundante jugo y sabor intenso.</td><td>Mallas de 50 o 100 unidades; talla ≥ 4,5 cm.</td></tr>
+        <tr><td>CM-02</td><td>Concha macho viva (<em>A. similis</em>)</td><td>Valva alargada y fina, carne firme y mayor rendimiento cárnico.</td><td>Mallas de 50 o 100 unidades; talla ≥ 4,5 cm.</td></tr>
+        <tr><td>CS-03</td><td>Combo mixto tradicional</td><td>50 conchas hembras y 50 machos seleccionadas y lavadas.</td><td>Malla de 100 unidades.</td></tr>
+        <tr><td>CP-04</td><td>Pulpa de concha prieta al vacío</td><td>Carne y jugo natural desconchados bajo BPM y congelados ultrarrápidamente.</td><td>Fundas de 500 g y 1.000 g.</td></tr>
+        <tr><td>SV-05</td><td>Suscripción B2B y envío refrigerado</td><td>Abastecimiento semanal para restaurantes.</td><td>Entrega puerta a puerta en cajas térmicas.</td></tr>
+      </tbody>
+    </table>
+
+    <h3 id="clientes">4.1.2. Clientes</h3>
+    <div class="grid">
+      <div class="card"><h3>B2C - Hogares</h3><p>Hombres y mujeres de 25 a 60 años residentes en Esmeraldas, Quito, Guayaquil, Santo Domingo e Ibarra. Buscan mariscos frescos, limpios y entregados sin acudir a mercados congestionados.</p></div>
+      <div class="card"><h3>B2B - HORECA</h3><p>Cevicherías, marisquerías, hoteles y servicios de catering que requieren entre 500 y 3.000 conchas por semana, conteo exacto, factura electrónica y entregas puntuales.</p></div>
+    </div>
+
+    <h3 id="competencia">4.1.3. Competencia</h3>
+    <table>
+      <thead><tr><th>Competidor</th><th>Oferta principal</th><th>Fortaleza</th><th>Debilidad frente al proyecto</th></tr></thead>
+      <tbody>
+        <tr><td>Intermediarios mayoristas</td><td>Concha a granel sin clasificación</td><td>Disponibilidad inmediata y venta al contado</td><td>No separan especies, carecen de higiene y conteo exacto.</td></tr>
+        <tr><td>Vendedores informales</td><td>Publicaciones por Facebook y WhatsApp</td><td>Trato directo y precios bajos</td><td>No ofrecen pagos seguros, facturación ni entregas regulares.</td></tr>
+        <tr><td>Pescaderías gourmet</td><td>Mariscos empacados en bandejas</td><td>Infraestructura fría y respaldo de marca</td><td>Precios elevados y menor frescura por intermediación.</td></tr>
+      </tbody>
+    </table>
+
+    <h3 id="requerimientos">4.2. Necesidades y requerimientos</h3>
+    <ul>
+      <li><strong>Tecnológicos:</strong> Dominio propio, hosting rápido, certificado SSL, CMS WordPress + WooCommerce, pasarelas de pago, WhatsApp Business y módulo mayorista.</li>
+      <li><strong>Físicos:</strong> Mesa inoxidable, gavetas caladas, balanza digital, selladora al vacío, congelador horizontal de 400 litros y cajas isotérmicas.</li>
+      <li><strong>Legales y sanitarios:</strong> RUC, facturación electrónica, permiso municipal, BPM, guías de movilización y cumplimiento de talla mínima y vedas.</li>
+    </ul>
+  </section>
+
+  <section id="marketing">
+    <h2 class="section-title">5. Plan de marketing</h2>
+
+    <h3 id="precio">5.1. Precio</h3>
+    <table>
+      <thead><tr><th>Producto / presentación</th><th>Costo directo</th><th>Precio B2C</th><th>Precio B2B (≥5 cientos)</th></tr></thead>
+      <tbody>
+        <tr><td>Concha hembra viva - ciento</td><td>USD 9,50</td><td>USD 15,00</td><td>USD 13,50</td></tr>
+        <tr><td>Concha macho viva - ciento</td><td>USD 8,00</td><td>USD 13,00</td><td>USD 11,50</td></tr>
+        <tr><td>Combo mixto - ciento</td><td>USD 8,75</td><td>USD 14,00</td><td>USD 12,50</td></tr>
+        <tr><td>Medio ciento hembra o macho</td><td>USD 4,80</td><td>USD 8,00</td><td>USD 7,20</td></tr>
+        <tr><td>Pulpa al vacío - 500 g</td><td>USD 6,20</td><td>USD 10,50</td><td>USD 9,20</td></tr>
+      </tbody>
+    </table>
+
+    <h3 id="producto">5.2. Producto</h3>
+    <p>La diferenciación se realiza mediante fichas educativas y fotografías reales, descripción gastronómica, fecha de recolección, código de lote, guía de conservación y receta sugerida. Los pedidos llevarán mallas etiquetadas y trazabilidad completa.</p>
+
+    <h3 id="distribucion">5.3. Distribución y ubicación</h3>
+    <p>El centro de acopio, lavado y despacho se ubicará en Limones o Valdez, con acceso a los muelles y conexión a la vía E15. Las entregas locales utilizarán reparto motorizado refrigerado el mismo día. Los envíos interprovinciales se realizarán durante la noche en cajas térmicas hacia Quito, Guayaquil y Santo Domingo, con entrega en menos de 14 horas.</p>
+
+    <h3 id="publicidad">5.4. Publicidad</h3>
+    <ul>
+      <li>Contenido en TikTok, Instagram y Facebook para mostrar cosecha sostenible, diferencias entre especies y preparaciones culinarias.</li>
+      <li>Pauta geolocalizada en Meta Ads y Google Ads dirigida a restaurantes y consumidores de Esmeraldas, Quito y Guayaquil.</li>
+      <li>Marketing directo B2B mediante el envío de muestras gratuitas a 25 cevicherías seleccionadas.</li>
+    </ul>
+
+    <h3 id="ruta">5.5. Plan de acción</h3>
+    <table>
+      <thead><tr><th>Fase</th><th>Período</th><th>Actividades clave</th><th>Responsable</th></tr></thead>
+      <tbody>
+        <tr><td>1. Formalización y acopio</td><td>Mes 1</td><td>RUC, permisos, acuerdos con asociaciones y adecuación del centro de lavado.</td><td>Gerencia / Operaciones</td></tr>
+        <tr><td>2. Desarrollo web</td><td>Meses 1-2</td><td>Diseño, carga del catálogo, integración de pagos y pruebas de compra.</td><td>Desarrollador web</td></tr>
+        <tr><td>3. Lanzamiento digital</td><td>Meses 2-3</td><td>Activación de redes, campaña de lanzamiento y visitas comerciales B2B.</td><td>Marketing y ventas</td></tr>
+        <tr><td>4. Consolidación y escala</td><td>Meses 4-12</td><td>Suscripciones semanales, optimización SEO y ampliación de rutas nacionales.</td><td>Todo el equipo</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="produccion">
+    <h2 class="section-title">6. Organización de la producción</h2>
+    <h3 id="estrategia">6.1. Estrategia de producción</h3>
+    <p>La operación se basará en acopio programado bajo pedido con stock de seguridad refrigerado de 24 horas:</p>
+    <ol>
+      <li><strong>Recepción y control de talla:</strong> Verificación inmediata con calibrador vernier para asegurar que el 100% supere los 4,5 cm.</li>
+      <li><strong>Clasificación biológica:</strong> Separación manual entre <em>A. tuberculosa</em> y <em>A. similis</em>, descartando ejemplares abiertos o dañados.</li>
+      <li><strong>Limpieza y depuración:</strong> Lavado con agua salobre limpia y cepillado externo para eliminar lodo y materia orgánica.</li>
+      <li><strong>Empaque y cadena de frío:</strong> Conteo en mallas de 50 o 100 unidades o desconchado higiénico para pulpa al vacío. Almacenamiento entre 4 °C y 7 °C hasta el despacho.</li>
+    </ol>
+
+    <h3 id="proveedores">6.2. Proveedores</h3>
+    <table>
+      <thead><tr><th>Categoría</th><th>Proveedor referencial</th><th>Insumo / servicio</th><th>Condición de compra</th></tr></thead>
+      <tbody>
+        <tr><td>Materia prima principal</td><td>Asociaciones artesanales de Eloy Alfaro</td><td>Concha prieta viva de ambos tipos</td><td>Pago contra entrega en muelle y precio justo por ciento.</td></tr>
+        <tr><td>Empaques y cadena de frío</td><td>Plásticos y Empaques del Pacífico / TermoEnvases</td><td>Mallas, fundas de vacío, cajas y gel packs</td><td>Compra mensual al por mayor con crédito a 15 días.</td></tr>
+        <tr><td>Servicios tecnológicos</td><td>Hosting Ecuador / proveedor de pagos</td><td>Dominio, hosting, SSL, mantenimiento y pasarela</td><td>Suscripción anual y comisión por transacción.</td></tr>
+        <tr><td>Transporte y logística</td><td>Cooperativas de transporte / courier refrigerado</td><td>Flete interprovincial en bodega refrigerada</td><td>Tarifa preferencial por caja despachada.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="economia">
+    <h2 class="section-title">7. Información económica</h2>
+    <h3 id="ventas">7.1. Proyección de ventas</h3>
+    <table>
+      <thead><tr><th>Línea de producto</th><th>Precio prom.</th><th>Trim. 1</th><th>Trim. 2</th><th>Trim. 3</th><th>Trim. 4</th><th>Total año 1</th></tr></thead>
+      <tbody>
+        <tr><td>Concha hembra (cientos)</td><td>USD 14,25</td><td>180 u. / 2.565</td><td>230 u. / 3.278</td><td>270 u. / 3.848</td><td>320 u. / 4.560</td><td>USD 14.250</td></tr>
+        <tr><td>Concha macho (cientos)</td><td>USD 12,25</td><td>150 u. / 1.838</td><td>190 u. / 2.328</td><td>230 u. / 2.818</td><td>270 u. / 3.308</td><td>USD 10.290</td></tr>
+        <tr><td>Combo mixto (cientos)</td><td>USD 13,25</td><td>80 u. / 1.060</td><td>110 u. / 1.458</td><td>130 u. / 1.723</td><td>160 u. / 2.120</td><td>USD 6.360</td></tr>
+        <tr><td>Pulpa al vacío (500 g)</td><td>USD 9,85</td><td>40 u. / 394</td><td>60 u. / 591</td><td>75 u. / 739</td><td>87 u. / 856</td><td>USD 2.580</td></tr>
+        <tr class="total-row"><td colspan="2">Ingresos proyectados</td><td>USD 5.856,50</td><td>USD 7.653,50</td><td>USD 9.126,00</td><td>USD 10.844,00</td><td>USD 33.480,00</td></tr>
+      </tbody>
+    </table>
+
+    <h3 id="costos">7.2. Análisis de costos y relación beneficio-costo</h3>
+    <table>
+      <thead><tr><th>Rubro económico</th><th>Detalle</th><th>Monto anual</th></tr></thead>
+      <tbody>
+        <tr><td>1. Inversión inicial fija y diferida</td><td>Desarrollo web, equipos de frío e inox, permisos y capital inicial.</td><td>USD 3.850,00</td></tr>
+        <tr><td>2. Costos variables</td><td>Compra de concha, mallas, cajas térmicas y gel packs.</td><td>USD 17.640,00</td></tr>
+        <tr><td>3. Costos fijos operativos y marketing</td><td>Servicios básicos, hosting, publicidad, transporte local y mano de obra.</td><td>USD 7.160,00</td></tr>
+        <tr class="total-row"><td colspan="2">Total costos del proyecto</td><td>USD 28.650,00</td></tr>
+        <tr class="total-row"><td colspan="2">Ingresos proyectados</td><td>USD 33.480,00</td></tr>
+        <tr class="total-row"><td colspan="2">Utilidad neta proyectada</td><td>USD 4.830,00</td></tr>
+      </tbody>
+    </table>
+    <div class="callout">
+      <strong>B/C operativa:</strong> USD 33.480 / USD 24.800 = <strong>1,35</strong>.<br>
+      <strong>B/C incluyendo la inversión inicial:</strong> USD 33.480 / USD 28.650 = <strong>1,17</strong>.
+      El proyecto recupera su inversión inicial durante el quinto mes y genera utilidad neta en el primer año.
+    </div>
+  </section>
+
+  <section id="conclusiones">
+    <h2 class="section-title">8. Conclusiones - Informe de pre-factibilidad</h2>
+    <ul>
+      <li><strong>Factibilidad técnica:</strong> La tienda puede desarrollarse con plataformas CMS modernas, pasarelas locales y protocolos accesibles de cadena de frío.</li>
+      <li><strong>Factibilidad comercial:</strong> Existe demanda insatisfecha en hogares urbanos y restaurantes que valoran especies diferenciadas, conteo exacto y talla certificada.</li>
+      <li><strong>Factibilidad financiera:</strong> La inversión inicial es moderada, el punto de equilibrio se alcanza en el quinto mes y se proyecta utilidad en el primer año.</li>
+      <li><strong>Dictamen final:</strong> El proyecto es viable desde las perspectivas técnica, comercial y financiera, y promueve el comercio justo y la conservación del manglar.</li>
+    </ul>
+  </section>
+
+  <section id="bibliografia">
+    <h2 class="section-title">9. Bibliografía</h2>
+    <ul>
+      <li>Instituto Público de Investigación de Acuicultura y Pesca (IPIAP). (2024). <em>Evaluación del recurso concha prieta (<em>Anadara tuberculosa</em> y <em>Anadara similis</em>) en los manglares de Esmeraldas</em>. Guayaquil, Ecuador.</li>
+      <li>Kotler, P. y Armstrong, G. (2021). <em>Fundamentos de Marketing</em> (14.ª ed.). Pearson Educación.</li>
+      <li>Laudon, K. C. y Traver, C. G. (2023). <em>E-commerce: Negocios, tecnología y sociedad</em> (17.ª ed.). Pearson.</li>
+      <li>Ministerio de Producción, Comercio Exterior, Inversiones y Pesca (MPCEIP). (2023). <em>Acuerdo ministerial sobre talla mínima de captura y vedas de la concha prieta</em>. Quito, Ecuador.</li>
+      <li>Sapag Chain, N., Sapag Chain, R. y Sapag Puelma, J. M. (2022). <em>Preparación y evaluación de proyectos</em> (7.ª ed.). McGraw-Hill.</li>
+    </ul>
+  </section>
+
+  <section id="anexos">
+    <h2 class="section-title">10. Anexos</h2>
+    <h3>Anexo 1: Arquitectura del sitio web</h3>
+    <table>
+      <thead><tr><th>Sección</th><th>Contenido y funcionalidad</th></tr></thead>
+      <tbody>
+        <tr><td>Inicio</td><td>Banner de frescura desde Eloy Alfaro y accesos a hembra, macho y pedidos para restaurantes.</td></tr>
+        <tr><td>Catálogo / Tienda</td><td>Filtros por especie y presentación, y calculadora de porciones.</td></tr>
+        <tr><td>Conoce la diferencia</td><td>Guía visual entre <em>A. tuberculosa</em> y <em>A. similis</em> y sus mejores usos culinarios.</td></tr>
+        <tr><td>Trazabilidad y manglar</td><td>Asociaciones aliadas, talla mínima y calendario oficial de vedas.</td></tr>
+        <tr><td>Canal restaurantes</td><td>Cotización mayorista, suscripción semanal y factura electrónica.</td></tr>
+        <tr><td>Carrito y checkout</td><td>Destino, costo refrigerado, pasarela de pago y confirmación por WhatsApp.</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Anexo 2: Comparación técnica</h3>
+    <table>
+      <thead><tr><th>Característica</th><th>Concha hembra</th><th>Concha macho</th></tr></thead>
+      <tbody>
+        <tr><td>Forma de valva</td><td>Redondeada, ovalada y gruesa.</td><td>Alargada, estrecha y delgada.</td></tr>
+        <tr><td>Coloración interna</td><td>Intensa con abundante líquido oscuro.</td><td>Más clara y menor proporción de líquido.</td></tr>
+        <tr><td>Rendimiento y textura</td><td>Muy jugosa, textura suave y sabor marino pronunciado.</td><td>Mayor proporción de carne firme por unidad.</td></tr>
+        <tr><td>Uso gastronómico ideal</td><td>Ceviche, conchas asadas y cócteles.</td><td>Arroz marino, encocado, sopas y sudados.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="glosario">
+    <h2 class="section-title">11. Glosario</h2>
+    <dl>
+      <dt><strong>Anadara similis</strong></dt><dd>Molusco bivalvo conocido comercialmente como concha macho, caracterizado por su concha alargada y delgada.</dd>
+      <dt><strong>Anadara tuberculosa</strong></dt><dd>Molusco bivalvo de manglar conocido como concha hembra por su forma redondeada y abundante jugo.</dd>
+      <dt><strong>B2B (Business-to-Business)</strong></dt><dd>Modelo de comercio entre empresas, como restaurantes y hoteles.</dd>
+      <dt><strong>B2C (Business-to-Consumer)</strong></dt><dd>Venta directa desde la tienda virtual hacia el consumidor final.</dd>
+      <dt><strong>Cadena de frío</strong></dt><dd>Conjunto de normas y equipos que mantienen temperaturas bajas controladas desde el acopio hasta la entrega.</dd>
+      <dt><strong>Depuración</strong></dt><dd>Proceso sanitario mediante el cual los moluscos eliminan arena y sedimentos en agua salobre limpia.</dd>
+      <dt><strong>Pasarela de pagos</strong></dt><dd>Servicio tecnológico que autoriza y procesa pagos electrónicos de forma cifrada.</dd>
+      <dt><strong>Talla mínima legal</strong></dt><dd>Medida mínima de 45 mm establecida por la autoridad pesquera. Está prohibida la captura y venta de ejemplares menores.</dd>
+      <dt><strong>Veda</strong></dt><dd>Período oficial de prohibición temporal de extracción y comercialización para proteger el ciclo reproductivo.</dd>
+    </dl>
+    <p class="footer">Estudio de Pre-Factibilidad Comercial y Digital - Sector Marisquero y Acuícola<br>Eloy Alfaro, Esmeraldas - Ecuador - 2026</p>
+  </section>
+
+</main>
+</body>
+</html>
